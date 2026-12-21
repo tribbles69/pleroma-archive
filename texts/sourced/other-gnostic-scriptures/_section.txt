@@ -1,0 +1,4 @@
+Title: Other Gnostic Scriptures
+About: Gnostic writings that survived outside the Nag Hammadi codices.
+Empty: Texts under curation.
+Order: 15
