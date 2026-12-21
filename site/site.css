@@ -75,7 +75,7 @@ mark { background:rgba(201,168,76,.45); color:inherit; }
 .contents { margin-bottom:36px; border:1px solid var(--parchment-dark); padding:12px 20px; }
 .contents summary { cursor:pointer; font:400 .8rem/1.8 'Cinzel', serif; letter-spacing:.15em; text-transform:uppercase; color:var(--gold); }
 .contents ol { margin:8px 0 8px 22px; }
-.reader { max-width:680px; margin:0 auto 60px; font-size:1.12rem; line-height:1.8; }
+.reader { max-width:680px; margin:0 auto 60px; font-family:'Crimson Text', 'Noto Sans Coptic', Georgia, serif; font-size:1.12rem; line-height:1.8; }
 .reader p { font-size:inherit; margin-bottom:1.1em; }
 .reader h2, .reader h3, .reader h4 { font-family:'Cinzel', serif; font-weight:600; letter-spacing:.05em; text-transform:none; color:var(--ink); border:0; padding:0; margin:1.8em 0 .7em; }
 .reader h2 { font-size:1.15rem; } .reader h3 { font-size:1.02rem; } .reader h4 { font-size:.95rem; }
@@ -84,7 +84,8 @@ mark { background:rgba(201,168,76,.45); color:inherit; }
 .reader hr { border:0; border-top:1px solid var(--parchment-dark); margin:2em 0; }
 .reader table { display:block; overflow-x:auto; border-collapse:collapse; margin-bottom:1.1em; }
 .reader td, .reader th { border:1px solid var(--parchment-dark); padding:6px 10px; text-align:left; }
-.record dl { display:grid; grid-template-columns:auto 1fr; gap:6px 22px; }
+.record dl { display:grid; grid-template-columns:auto minmax(0, 1fr); gap:6px 22px; }
+.record dd { min-width:0; overflow-wrap:anywhere; }
 .record dt { color:var(--soft); font-style:italic; }
 .near { display:flex; justify-content:space-between; gap:20px; margin:0; text-transform:none; letter-spacing:.04em; font-size:.85rem; }
 .near :last-child { text-align:right; } .near span { margin:0; }
