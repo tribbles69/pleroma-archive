@@ -1,0 +1,4 @@
+Title: Hermetica
+About: Writings attributed to Hermes Trismegistus.
+Empty: Hermetic texts under curation.
+Order: 20

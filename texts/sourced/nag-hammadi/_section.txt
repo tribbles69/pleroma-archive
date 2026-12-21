@@ -1,0 +1,4 @@
+Title: Nag Hammadi Library
+About: Texts from the Coptic codices found near Nag Hammadi in 1945.
+Empty: Texts under curation.
+Order: 10
