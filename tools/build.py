@@ -37,7 +37,7 @@ class Held(Exception):
 
 
 def slugify(s):
-    s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
+    s = unicodedata.normalize('NFKD', s.replace('æ', 'ae').replace('œ', 'oe').replace('Æ', 'Ae').replace('Œ', 'Oe')).encode('ascii', 'ignore').decode().lower()
     return re.sub(r'[^a-z0-9]+', '-', s.replace("'", '')).strip('-')
 
 
@@ -144,7 +144,7 @@ def headings(h):
     toc, seen = [], {}
 
     def tag(m):
-        words = html.unescape(re.sub(r'<[^>]+>', '', m[2])).strip()
+        words = html.unescape(re.sub(r'<sup>.*?</sup>|<[^>]+>', '', m[2])).strip()      # note numbers stay out of the contents
         s = slugify(words) or 'section'
         seen[s] = seen.get(s, 0) + 1
         s = s if seen[s] == 1 else f'{s}-{seen[s]}'

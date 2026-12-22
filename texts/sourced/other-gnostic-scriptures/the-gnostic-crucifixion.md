@@ -51,7 +51,7 @@ And my Lord stood in the midst of the Cave, and filled it with light, and said:
 
 5\. \[98 (xiii.)\] And having thus spoken, He showed me a Cross of Light set up, and round the Cross a vast multitude, and therein one form and a similar appearance, and in the Cross another multitude not having one form.
 
-6\. And I beheld the Lord Himself above the Cross. He had, however, no shape, but only as it were a voice--not, however, this voice to which we are accustomed, but one of its own kind and beneficent and truly of God, saying unto me:
+6\. And I beheld the Lord Himself above the Cross. He had, however, no shape, but only as it were a voice—not, however, this voice to which we are accustomed, but one of its own kind and beneficent and truly of God, saying unto me:
 
 7\. "John, one there needs must be to hear those things, from Me; for I long for one who will hear.
 
@@ -59,11 +59,11 @@ And my Lord stood in the midst of the Cave, and filled it with light, and said:
 
 9\. "Now those things \[it is called\] as towards men; but as to what it is in truth, itself in its own meaning to itself, and declared unto Us, \[it is\] the defining (or delimitation) of all things, both the firm necessity of things fixed from things unstable, and the 'harmony' of Wisdom.
 
-10\. "And as it is Wisdom in 'harmony,' there are those on the Right and those on the Left--powers, authorities, principalities, and dæmons, energies, threats, powers of wrath, slanderings--and the Lower Root from which hath come forth the things in genesis.
+10\. "And as it is Wisdom in 'harmony,' there are those on the Right and those on the Left—powers, authorities, principalities, and dæmons, energies, threats, powers of wrath, slanderings—and the Lower Root from which hath come forth the things in genesis.
 
-11 \[99\]. "This, then, is the Cross which by the Word (Logos) hath been the means of 'cross-beaming' all things--at the same time separating off the things that proceed from genesis and those below it \[from those above\], and also compacting them all into one.
+11 \[99\]. "This, then, is the Cross which by the Word (Logos) hath been the means of 'cross-beaming' all things—at the same time separating off the things that proceed from genesis and those below it \[from those above\], and also compacting them all into one.
 
-12\. "But this is not the cross of wood which thou shalt see when thou descendest hence; nor am I he that is upon the cross--\[I\] whom now thou seest not, but only hearest a voice.
+12\. "But this is not the cross of wood which thou shalt see when thou descendest hence; nor am I he that is upon the cross—\[I\] whom now thou seest not, but only hearest a voice.
 
 13\. "I was held \[to be\] what I am not, not being what I was to many others; nay, they will call Me something else, abject and not worthy of Me. As, then, the Place of Rest is neither seen nor spoken of, much more shall I, the Lord of it, be neither seen \[nor spoken of\].
 
@@ -97,7 +97,7 @@ The translation is frequently a matter of difficulty, for the text has been copi
 
 It is always a matter of difficulty for the rigidly objective mind to understand the point of view of the Gnostic scripture-writers. One thing, however, is certain: they lived in times when the rigid orthodoxy of the canon was not yet established. They were in the closest touch with the living tradition of scripture-writing, and they knew the manner of it.
 
-The probability is that paragraphs 1-3 are from the pen of the redactor or compiler of the *Acts*, and that the narrative, beginning with the words "And my Lord stood in the midst of the Cave," is incorporated from prior material--a mystic vision or apocalypse circulated in the inner circles.
+The probability is that paragraphs 1-3 are from the pen of the redactor or compiler of the *Acts*, and that the narrative, beginning with the words "And my Lord stood in the midst of the Cave," is incorporated from prior material—a mystic vision or apocalypse circulated in the inner circles.
 
 The compiler knows the general Gospel-story, and seems prepared to admit its historical basis; at the same time he knows well that the story circulated among the people is but the outer veil of the mystery, and so he hands on what we may well believe was but one of many visions of the mystic crucifixion.
 
@@ -109,7 +109,7 @@ The gentle contempt of those who had entered into the mystery, for those unknowi
 
 But to the Gnostic the Mount of Olives was no physical hill, though it was a mount in the physical, and Jerusalem no physical city, though a city in the physical. The Mount, however it might be distinguished locally, was the Height of Contemplation, and the bringing into activity of a certain inner consciousness; even as Jerusalem here was the Jerusalem below, the physical consciousness.
 
-3\. The sentence "when He was hung on the tree of the Cross" contains a great puzzle. The word for "tree" in the original is *batos*; this may mean the "bush" or "tree" of the cross. But the Cross for the Gnostics was a living symbol. It was not only the cross of dead wood, or the dead trunk of a tree lopped of its branches--a symbol of Osiris in death; it was also the Tree of Life, and was equated with the "Fiery Bush" out of which the Angel of God spake to Moses--that is the Tree of Fiery Life, in the Paradise of man's inner nature, whence the Word of God expresses itself to one who is worthy to hear. And this Tree of Life was also, as the Cross, the Tree of Knowledge of Good and Evil; indeed, both are but one Tree, for the fruit of the Tree of Life is the knowledge of good and evil, the cross of the opposites.
+3\. The sentence "when He was hung on the tree of the Cross" contains a great puzzle. The word for "tree" in the original is *batos*; this may mean the "bush" or "tree" of the cross. But the Cross for the Gnostics was a living symbol. It was not only the cross of dead wood, or the dead trunk of a tree lopped of its branches—a symbol of Osiris in death; it was also the Tree of Life, and was equated with the "Fiery Bush" out of which the Angel of God spake to Moses—that is the Tree of Fiery Life, in the Paradise of man's inner nature, whence the Word of God expresses itself to one who is worthy to hear. And this Tree of Life was also, as the Cross, the Tree of Knowledge of Good and Evil; indeed, both are but one Tree, for the fruit of the Tree of Life is the knowledge of good and evil, the cross of the opposites.
 
 But seeing that the word *batos* in Greek had also another meaning, the Gnostics, by their method of mystical word-play, based on the power of sound, brought this further meaning into use for the expansion of the idea. The difference of accentuation and of gender (though the reading of the Septuagint is masculine and not feminine as is usual with *batos* in the sense of bush or tree) presented no difficulty to the word-alchemy of these allegorists.
 
@@ -127,19 +127,19 @@ That is, presumably, the material Air, Air of the Darkness, as compared with the
 
 In other words *Batos*, as Air, was the link between Light and Darkness, which Darkness was regarded as essentially a flowing or Watery chaos. The Batos was the Way Down and the Way Up of souls.
 
-We are not, however, to suppose that the origin of this idea was the text of *Exodus*. By no means; the idea came first, indeed was fundamental with the Gnosis; the mystic exegesis of the "burning bush" passage was an exercise in ingenuity. For the Gnosis, the that which at once separated and united the Light and the Darkness was the Cross. The Angel of God speaking to Moses out of the Fiery Batos was for the Christian Gnostics one of the most striking apocalypses of ancient Jewish scripture; and it was primarily one of the chief functions of the Gnosis to throw light on the under-meaning. This the Docetic exegete does in his own fashion, using the reading of the Greek Targum or Translation of the Seventy, in this wise: "*Batos?* *Batos* does not mean 'bush' really, but 'medium of transmission,'" It is by means of this that the Word of God comes unto us--namely, by the mystery of the uniter-separator in one, which was called by many names.
+We are not, however, to suppose that the origin of this idea was the text of *Exodus*. By no means; the idea came first, indeed was fundamental with the Gnosis; the mystic exegesis of the "burning bush" passage was an exercise in ingenuity. For the Gnosis, the that which at once separated and united the Light and the Darkness was the Cross. The Angel of God speaking to Moses out of the Fiery Batos was for the Christian Gnostics one of the most striking apocalypses of ancient Jewish scripture; and it was primarily one of the chief functions of the Gnosis to throw light on the under-meaning. This the Docetic exegete does in his own fashion, using the reading of the Greek Targum or Translation of the Seventy, in this wise: "*Batos?* *Batos* does not mean 'bush' really, but 'medium of transmission,'" It is by means of this that the Word of God comes unto us—namely, by the mystery of the uniter-separator in one, which was called by many names.
 
 For instance, in setting forth the Sophia-mythus, or Wisdom-story, or mystery of cosmogenesis, of the Valentinian school, Hippolytus (*op. cit.*, vi. 3), treats of the Cross as the final mystery of all. With original documents before him, he writes:
 
 "Now it is called Boundary, because it bounds off the Deficiency from the Fullness \[so as to make it\] exterior to it; it is called Partaker because it partakes of the Deficiency as well; and it is called Cross (or Stock) because it hath been fixed immovably and unchangeably, so that nothing of the Deficiency should be able to approach the eternities within the Fullness."
 
-Here it is useless to tie oneself to the physical symbol of a cross. The Stauros (Cross) in its true self is a living idea, a reality or root-principle. It is the principle of separation and limit, dividing entity from non-entity, being from non-being, perfection from imperfection, fullness or sufficiency from deficiency or insufficiency--Light from Darkness. It is the that which causes all opposites. At the same time it shares in all opposites, for it is the immediate emanation of the Father Himself, and therefore unites while separating. It is, therefore, the principle of participation or sharing in, sharing in both the Fullness and the Deficiency. Finally, it is the Stock or Pillar as that which "has stood, stands and will stand"--the principle of immobility, as the energy of the Father in His aspect of the supreme Individuality that changes not, because he is Lord of the ever-changing.
+Here it is useless to tie oneself to the physical symbol of a cross. The Stauros (Cross) in its true self is a living idea, a reality or root-principle. It is the principle of separation and limit, dividing entity from non-entity, being from non-being, perfection from imperfection, fullness or sufficiency from deficiency or insufficiency—Light from Darkness. It is the that which causes all opposites. At the same time it shares in all opposites, for it is the immediate emanation of the Father Himself, and therefore unites while separating. It is, therefore, the principle of participation or sharing in, sharing in both the Fullness and the Deficiency. Finally, it is the Stock or Pillar as that which "has stood, stands and will stand"—the principle of immobility, as the energy of the Father in His aspect of the supreme Individuality that changes not, because he is Lord of the ever-changing.
 
 That such a master-idea is difficult to grasp goes without saying; it was confessedly the supreme mystery. From it the mind, the formal mind of man, "falls back unable to grasp it"; for it is precisely this personal mind that creates duality, and insinuates itself between cause and effect. The spiritual Mind alone can embrace the opposites.
 
-But to return to our text. "When He was hung on the *batos* of the Cross"--when He had reached the state of balance, was in the mystic centre--then at the sixth hour, that is mid-day, when there was greatest light, there was also greatest darkness.
+But to return to our text. "When He was hung on the *batos* of the Cross"—when He had reached the state of balance, was in the mystic centre—then at the sixth hour, that is mid-day, when there was greatest light, there was also greatest darkness.
 
-And then when the Lord, the Higher Self of the man, was balanced and justified, the man, the disciple, became conscious, in the cave of his heart--that is to say, in his inmost substantial nature--of the Presence of Light.
+And then when the Lord, the Higher Self of the man, was balanced and justified, the man, the disciple, became conscious, in the cave of his heart—that is to say, in his inmost substantial nature—of the Presence of Light.
 
 4\. Thereon follow the illumination and the explanation of the familiar drama of appearance taught to those "without the mystery."
 
@@ -147,11 +147,11 @@ And then when the Lord, the Higher Self of the man, was balanced and justified, 
 
 And yet the drama below is real enough; there are ever crucifixion and piercing and the drinking of vinegar and gall, before the triumphant Christ is born. It is by such means that His Body is conformed; it is the mystery of the transformation of what we call evil into good. The Body of the Christ is perfected by the absorption of the impersonal evil of the world, which He transmutes into blessing.
 
-"’Twas I who put it in thy heart to ascend this Mount." I am thy Self, thy true God; 'twas I energizing in thee who enabled thee to rise to the height of contemplation, where thou canst "hear what disciple should learn from Master and man from God." The man has now reached the stage of Hearer in the Spiritual Mysteries.
+"’Twas I who put it in thy heart to ascend this Mount." I am thy Self, thy true God; ’twas I energizing in thee who enabled thee to rise to the height of contemplation, where thou canst "hear what disciple should learn from Master and man from God." The man has now reached the stage of Hearer in the Spiritual Mysteries.
 
-5\. There then follows the vision of the great Cross of Light, fixed firm, and stretching from earth to heaven. Round its foot on earth is a vast multitude of all the nations of the world; they resemble one another in that they are configured according to the Darkness, their "Spark burns low." On the Cross, or in it, for doubtless the seer saw within as well as without, was another multitude of various grades of light, being formed into some marvellous Image like unto the Divine, but not yet completed--as it might be the Rose on the Cross, in the famous symbol of the Rosicrucians.
+5\. There then follows the vision of the great Cross of Light, fixed firm, and stretching from earth to heaven. Round its foot on earth is a vast multitude of all the nations of the world; they resemble one another in that they are configured according to the Darkness, their "Spark burns low." On the Cross, or in it, for doubtless the seer saw within as well as without, was another multitude of various grades of light, being formed into some marvellous Image like unto the Divine, but not yet completed—as it might be the Rose on the Cross, in the famous symbol of the Rosicrucians.
 
-6\. And above the Cross, lost in the dazzling brilliancy of the Fullness, John beheld the Lord; he *beheld* but could not *see*, because of the Great Light, as we are told in another great vision of the Master in the *Pistis Sophia*. He can hear only a Voice. But this Voice is no voice of man, but one "truly of God"--a Bath-kol or "Heavenly Voice," as the Rabbis called it--a Voice of sweetest reasonableness, using no words, but of a higher order of utterance, that can make the man speak to himself in his own language, using his own terms.
+6\. And above the Cross, lost in the dazzling brilliancy of the Fullness, John beheld the Lord; he *beheld* but could not *see*, because of the Great Light, as we are told in another great vision of the Master in the *Pistis Sophia*. He can hear only a Voice. But this Voice is no voice of man, but one "truly of God"—a Bath-kol or "Heavenly Voice," as the Rabbis called it—a Voice of sweetest reasonableness, using no words, but of a higher order of utterance, that can make the man speak to himself in his own language, using his own terms.
 
 7\. The sentence "I long for one who will hear," is instinct with the yearning of the Divine Love, the eagerness to bestow, the longing to speak if only there be one to hear.
 
@@ -175,7 +175,7 @@ Faith is of the contemplative mind; it embraces, it includes. It is therefore of
 
 Finally, the Cross regarded from this point of view is called Bread, the substance of Life.
 
-In a remarkable paper in *The Theosophical Review*, Nov., 1907, E. R. Innes speaks of a vision of a great drama of those Powers beyond the mind-spheres, which in the Indian scriptures are called Food and Eater--that is to say, the mystical union between the Not-self and the Self.
+In a remarkable paper in *The Theosophical Review*, Nov., 1907, E. R. Innes speaks of a vision of a great drama of those Powers beyond the mind-spheres, which in the Indian scriptures are called Food and Eater—that is to say, the mystical union between the Not-self and the Self.
 
 In the *Chhāndogyopaniṣhad*, for instance, we read of one who had passed into the heaven-world possessing a knowledge of the identity of the Self and Not-self. The transformations of his vehicles that thus occur in the inner states or worlds become as it were processes of natural digestion in his Great Body, for we read:
 
@@ -189,13 +189,13 @@ In the *Chhāndogyopaniṣhad*, for instance, we read of one who had passed into
 
 Our author in similar fashion writes of a soul watching the processes of its own substance in the heaven-world.
 
-"She watched the interaction of those two great currents of the One Great Life-Force--the Life-Force as Supporter, the Life-Force as Sustainer. She watched the great transfiguration of the crossing over of the surface-forms as life met life in perfect mystic union. As the currents crossed the forms changed, but without loss of life or consciousness. The Powers crossed and recrossed; and with each appearance of that sacred symbol there was further expansion and intensification of the Life-Force. At each piercing or insinuation of the one into the other, that which had been two became one, yet there still remained the two. She watched the great mystery of that Cross on which the Heavenly Man dies in order to live again.
+"She watched the interaction of those two great currents of the One Great Life-Force—the Life-Force as Supporter, the Life-Force as Sustainer. She watched the great transfiguration of the crossing over of the surface-forms as life met life in perfect mystic union. As the currents crossed the forms changed, but without loss of life or consciousness. The Powers crossed and recrossed; and with each appearance of that sacred symbol there was further expansion and intensification of the Life-Force. At each piercing or insinuation of the one into the other, that which had been two became one, yet there still remained the two. She watched the great mystery of that Cross on which the Heavenly Man dies in order to live again.
 
 "In heaven you do not demolish forms in order to sustain life, you daily insinuate yourself into all the forms you meet, and thus by supplying them with food, the food of your own greater life, you become each separate object, and gain in power and expansiveness. Thus in heaven by sacrifice do you grow and live, and slowly become the world. Thus in heaven do you give life to others in order to live yourself; thus do the many rebecome the One. The Great Mystery of the Bread of Life which must be partaken of by all before the Day of Triumph was acted out before her eyes."
 
 And it might be added that as heaven is a state and not a place, the mystery can be consummated on earth, and that this is the true sacrifice of the Christ and the Way to become a Christ.
 
-9\. Ideas of this or a similar order may be held not rashly to underlie the words of our text. The Cross of Life may well be called the Harmony--or articulation, or joining-together--of Wisdom, for it is by means of Wisdom that all the contraries are joined together, and this Articulation constitutes the "firm necessity" of Fate, which was also called in the Gnostic schools the Harmony. And if it is a Cross of Life, it is also a Cross of Light, for Life and Light are the eternally united twin-natures, female and male, of the Logos, the Good. Life is Passion and Light is Understanding. The Logos divides Himself to experience and know Himself.
+9\. Ideas of this or a similar order may be held not rashly to underlie the words of our text. The Cross of Life may well be called the Harmony—or articulation, or joining-together—of Wisdom, for it is by means of Wisdom that all the contraries are joined together, and this Articulation constitutes the "firm necessity" of Fate, which was also called in the Gnostic schools the Harmony. And if it is a Cross of Life, it is also a Cross of Light, for Life and Light are the eternally united twin-natures, female and male, of the Logos, the Good. Life is Passion and Light is Understanding. The Logos divides Himself to experience and know Himself.
 
 10\. All opposites unite in Wisdom as a ground; she is the pure substance in which all the powers play. It is only when the Cross is regarded as a separator, that it may be said to have a right and a left, with good forces on the one hand and evil on the other. The forces are in reality in themselves the same forces; it is the personality of the man (represented by the upright of the Cross), which refers all things to its incomplete self, that regards them as good and evil.
 
@@ -211,13 +211,13 @@ The text is to be found in Hippolytus' *Refutation of all Heresies* (vi., 18):
 
 "Of the universal Æons (Eternities) there are two Branchings, without beginning or end, from one Root, which is the Power unseeable, incomprehensible Silence.
 
-"Of these Branchings one is manifested from Above--the Great Power, Mind of the universals, ordering all things, male; and the other from Below--Great Thought, female, generating all things.
+"Of these Branchings one is manifested from Above—the Great Power, Mind of the universals, ordering all things, male; and the other from Below—Great Thought, female, generating all things.
 
-"Thence partnering one another they pair (lit. have union--*syzygía*), and bring into manifestation the Middle Distance, incomprehensible Air without beginning or end.
+"Thence partnering one another they pair (lit. have union—*syzygía*), and bring into manifestation the Middle Distance, incomprehensible Air without beginning or end.
 
 "In this is that Father, who supports and nourishes the things which have beginning and end.
 
-"This is He who has stood, stands and shall stand--a male-female Power in accordance with the transcendent Boundless Power, which hath neither beginning nor end, subsisting in onlyness.
+"This is He who has stood, stands and shall stand—a male-female Power in accordance with the transcendent Boundless Power, which hath neither beginning nor end, subsisting in onlyness.
 
 "It was by emanating from this Power (*sci.*, Incomprehensible Silence) that Thought-in-onlyness became two.
 
@@ -229,29 +229,29 @@ The text is to be found in Hippolytus' *Refutation of all Heresies* (vi., 18):
 
 "So is it, too, with that which is manifested from them; namely, that though it (*sci.* the Middle Distance, Incomprehensible Air) is one, it is found to be two, male-female, having the female in itself.
 
-"Thus is Mind in Thought--inseparable from one another, which though one are yet found to be two."
+"Thus is Mind in Thought—inseparable from one another, which though one are yet found to be two."
 
 I believe that our Vision of the Cross sets forth in living symbol precisely what is explained above in more "abstract" terms. It would, however, be a mistake to make abstractions of these sublime ideas; they must be realized as fullnesses, as transcendent realities. The Air, the Batos, the Middle Distance, is the manifestation, or thinking-manifest, of the Divine to Itself, the true meaning of *mā-yā*. (See the Trismegistic Sermon, "Though Unmanifest God is most Manifest," and the commentary, *H.*, ii., 99-109).
 
 11\. I have translated the term διαπηξἁμενος by "cross-beaming," for διαπἡγιον is a "cross-beam"; and I would refer the reader to the famous myth of Plato known as "The Vision of Er," where the same idea is set forth when we read:
 
-"There they saw the extremities of the Boundaries of the Heaven, extended in the midst of the Light; for this Light was the final Boundary of Heaven--*somewhat like the undergirdings of ships*--and thus confined its whole revolution." (See *H.*, i., 440.)
+"There they saw the extremities of the Boundaries of the Heaven, extended in the midst of the Light; for this Light was the final Boundary of Heaven—*somewhat like the undergirdings of ships*—and thus confined its whole revolution." (See *H.*, i., 440.)
 
 This "cross-beaming" or operation of the Cross is the mode of the energizing of the Logos. It is the simultaneous separating and joining of the generable and the ingenerable, the two modes of the Self-generable; it is the link between personal and impersonal, bound and free, finite and infinite. It is the instrument of creation, male-female in one.
 
-12\. There is little surprise, therefore, in learning that this mystery is not the "cross of wood" which the disciple will see and has seen in the pictures framed by his lower mind, when reading the historicized narrative of the mystery-drama or hearing the great story. Nor is it to be imagined that the Lord could be hung upon such a cross of wood, seeing that He is crucified in all men--He whom even the disciple in contemplation cannot see as He is, but can only hear the Wisdom of His Voice.
+12\. There is little surprise, therefore, in learning that this mystery is not the "cross of wood" which the disciple will see and has seen in the pictures framed by his lower mind, when reading the historicized narrative of the mystery-drama or hearing the great story. Nor is it to be imagined that the Lord could be hung upon such a cross of wood, seeing that He is crucified in all men—He whom even the disciple in contemplation cannot see as He is, but can only hear the Wisdom of His Voice.
 
 13\. "I was held to be what I am not." As to what the many say concerning the mystery, they speak as the many vain and contradictory opinions. Nay, even those who believed in Him have not understood; they have been content with a poor and unworthy conception of the mystery.
 
-The teaching seems to be that as the Christ-story was intended to be the setting-forth of an exemplar of what perfected man might be--namely, that the path was fully opened for him all the way up to God--it was spiritual suicide to rest content with a limited and prejudiced view. Every mould of thought was to be broken, every imperfect conception was to be transcended, if there was to be realization.
+The teaching seems to be that as the Christ-story was intended to be the setting-forth of an exemplar of what perfected man might be—namely, that the path was fully opened for him all the way up to God—it was spiritual suicide to rest content with a limited and prejudiced view. Every mould of thought was to be broken, every imperfect conception was to be transcended, if there was to be realization.
 
-For those who cling to the outward forms and symbols the Place of Rest is neither seen nor spoken of. This Place of Rest, this Home of Peace, is in reality the very Cross itself, the Firm Foundation, the that on which the whole creation rests. And if the Place of Rest, where all things cross, and unite, the Mystic Centre of the whole system, which is everywhere, is not seen or spoken of, "much more shall the Lord of it be neither seen nor spoken of"--He who has the power, of the Centre, who can adjust His "centre of gravity" at every moment of time, and therewith the attitude of this Great Body or, if it be preferred, of his Mind, and thus be in perpetual balance, as the Justified and the Just One.
+For those who cling to the outward forms and symbols the Place of Rest is neither seen nor spoken of. This Place of Rest, this Home of Peace, is in reality the very Cross itself, the Firm Foundation, the that on which the whole creation rests. And if the Place of Rest, where all things cross, and unite, the Mystic Centre of the whole system, which is everywhere, is not seen or spoken of, "much more shall the Lord of it be neither seen nor spoken of"—He who has the power, of the Centre, who can adjust His "centre of gravity" at every moment of time, and therewith the attitude of this Great Body or, if it be preferred, of his Mind, and thus be in perpetual balance, as the Justified and the Just One.
 
 14\. The interpretation of the Vision that follows in the text may in its turn be interpreted from several standpoints. It may be regarded cosmicly according to the *restauratio omnium*, when the whole creation becomes the object of the Great Mercy, as Basilides calls it; or it may be taken soteriologically as referring to the salvation or the making safe or sure of our humanity, or it may be referred to the perfection of the individual man.
 
 The multitude of one appearance are the Earth-bound, the Hylics as the Gnostics called them; that is, those who are immersed in things of matter, the "delights of the world." They are the Dead, because they are under the sway of birth-and-death, the spheres of Fate. They have not yet "risen from the Dead," and consciously ascended the Cross of Light and Life.
 
-Thus in the preface to *The Book of the Gnoses of the Invisible God*, that is to say, "The Book of the Gnosis of Jesus the Living One"--which begins with the beautiful words: "I have loved you and longed to give you Life"--we read the following Saying of the Lord:
+Thus in the preface to *The Book of the Gnoses of the Invisible God*, that is to say, "The Book of the Gnosis of Jesus the Living One"—which begins with the beautiful words: "I have loved you and longed to give you Life"—we read the following Saying of the Lord:
 
 "Jesus saith: Blessed is the man who crucifieth the world, and doth not let the world crucify him."
 
@@ -281,7 +281,7 @@ Elsewhere he tells us that the angels are the "people" of God; but there is a st
 
 And so in one of the Hymns of Thrice Greatest Hermes, after the triple trisagion, the "Hermes" or Illuminated prays:
 
-"And fill me with Thy Power and with this Grace of Thine, that I may give the Light to those in ignorance of the Race--my Brethren and Thy Sons." (*H.*, ii., 20.).
+"And fill me with Thy Power and with this Grace of Thine, that I may give the Light to those in ignorance of the Race—my Brethren and Thy Sons." (*H.*, ii., 20.).
 
 Philo calls it "self-taught," just as the Buddhists speak of the Arhats as *asekha*; and the Trismegistic teacher writes:
 
@@ -289,7 +289,7 @@ Philo calls it "self-taught," just as the Buddhists speak of the Arhats as *asek
 
 The "Elect Race" of Valentinus is the "Sonship" of Basilides that incarnates on earth for the abolition of Death. (*F.*, 303.)
 
-In the *Pistis Sophia* document, the Sophia, or the soul turning towards the Light, first utters seven repentances, or "turnings-of-the-mind," or rather of the whole nature. At the fourth of these, the turning-point of some subcycle of the great Return, she prays that the Image of the Light may not be turned or averted from her, for the time is come when "those who turn in the lowest regions" should be regarded--"the mystery which is made the type of the Race." (*F.*, 471.)
+In the *Pistis Sophia* document, the Sophia, or the soul turning towards the Light, first utters seven repentances, or "turnings-of-the-mind," or rather of the whole nature. At the fourth of these, the turning-point of some subcycle of the great Return, she prays that the Image of the Light may not be turned or averted from her, for the time is come when "those who turn in the lowest regions" should be regarded—"the mystery which is made the type of the Race." (*F.*, 471.)
 
 Again in the introduction to *The Book of the Great Logos according to the Mystery*, the disciples beg the Master to explain the Mystery of the Word. Jesus answers that the Life of His Father consists in their purifying their souls from all earthly stain, and making them to become the Race of the Mind, so that they may be filled with understanding and by His teaching perfect themselves. (*F.*, 528.)
 
@@ -301,7 +301,7 @@ Finally in the marvellous *Untitled Apocalypse* of the Bruce Codex we read:
 
 "'Give us authority that we may create for ourselves æons and worlds according to Thy Word, upon which Thou didst agree with Thy servant; for Thou alone art the changeless One, Thou alone the boundless, the uncontainable, self-taught, self-born Self-father; Thou alone art the unshakeable and unknowable; Thou alone art Silence and Love, and Source of all; Thou alone art virgin of matter, spotless; whose Race no man can tell, whose manifestation no man can comprehend.'" (*F.*, 564.)
 
-To understand, man must pass beyond the stage of man, and self-realize himself as "kin to Him"--the Logos.
+To understand, man must pass beyond the stage of man, and self-realize himself as "kin to Him"—the Logos.
 
 It is, however, doubtful whether "Race" is the correct reading in our text; but as it is the clear reading in 15 the above notes are germane to our study. The MS. apparently reads "every Limb." This again is one of the most general Gnostic mystical terms, and is taken over from the Osiric Mysteries. The Limbs of the God are scattered abroad, and collected together again in the resurrection. The inner meaning of this graphic symbolism may be gleaned from the following striking passages.
 
@@ -311,7 +311,7 @@ This also is the true Body of man, the Source of all his bodies. And so we read 
 
 "I stood on a lofty mountain and saw a Great Man, and another, a dwarf, and heard as it were a Voice of thunder, and drew nigh for to hear. And He spake unto me and said: 'I am thou, and thou art I; and wheresoever thou art, I am there, and in all am I sown (or scattered). And whencesoever thou willest, thou gatherest Me; and gathering Me, thou gatherest Thyself.'" (*F.*, 439.)
 
-This is a vision of the Great Person and little person, of the Higher Self and lower self. It may also be interpreted in terms of the Logos and humanity; but it comes nearer home to think of it as the mystery of the individual man--the scattering of the Limbs of the Great Person in the personalities that have been his in many births.
+This is a vision of the Great Person and little person, of the Higher Self and lower self. It may also be interpreted in terms of the Logos and humanity; but it comes nearer home to think of it as the mystery of the individual man—the scattering of the Limbs of the Great Person in the personalities that have been his in many births.
 
 This idea is brought out more clearly in a passage from *The Gospel of Philip*. It is an apology or defence, as it was called, a formula to be used by the soul in its ascent above, as it passed through the space of the Midst; and for the mystic it is a declaration of the state of a man who is in his last compulsory earth-life.
 
@@ -321,7 +321,7 @@ He has sown no children to the Ruler, the Lord of Death; he has not contracted a
 
 The Limbs were according to certain orderings, one of which was the configuration of the five-fold Star, the five-limbed Man. Thus in *The Acts of Thomas* we read:
 
-"Come Thou who art more ancient far than the five holy Limbs--Mind, Thought, Reflection, Thinking, Reasoning! Commune with them of later birth!" (*F.*, 422.)
+"Come Thou who art more ancient far than the five holy Limbs—Mind, Thought, Reflection, Thinking, Reasoning! Commune with them of later birth!" (*F.*, 422.)
 
 These five Limbs are also the five Words of the mystery of the Vesture of Light in the *Pistis Sophia* (p. 16), with which the Christ is clothed in power on the Day of Triumph, the Great Day "Come unto us," when His Limbs are gathered together and the Song of the Powers begins:
 
@@ -329,15 +329,15 @@ These five Limbs are also the five Words of the mystery of the Vesture of Light 
 
 In the whole document much is said of the "sweet mysteries that are in the Limbs of the Ineffable," but it would be too long to repeat it here. It will be perhaps of greater service to append a very striking passage, from *The Books of the Saviour*, which has been copied into the MS. of the *Pistis Sophia* (pp. 253, 254):
 
-"And they who are worthy of the Mysteries that dwell in the Ineffable, which are those that have not emanated--these are prior to the First Mystery. To use a similitude and correspondence of speech that ye may understand, they are the Limbs of the Ineffable. And each is according to the dignity of its Glory--the Head according to the dignity of the Head, the Eye according to the dignity of the Eye, the Ear according to the dignity of the Ear, and the rest of the Limbs \[in like fashion\]; so that the matter is plain: There are many Limbs (Members) but only one Body.
+"And they who are worthy of the Mysteries that dwell in the Ineffable, which are those that have not emanated—these are prior to the First Mystery. To use a similitude and correspondence of speech that ye may understand, they are the Limbs of the Ineffable. And each is according to the dignity of its Glory—the Head according to the dignity of the Head, the Eye according to the dignity of the Eye, the Ear according to the dignity of the Ear, and the rest of the Limbs \[in like fashion\]; so that the matter is plain: There are many Limbs (Members) but only one Body.
 
 "Of this I have spoken in a plan, a correspondence and similitude, but not in its true form; nor have I revealed the Word in Truth, but as the Mystery of the Ineffable.
 
-"And all the Limbs that are in Him..., that is, they that dwell in the Mystery of the Ineffable, and they that dwell in Him, and also the Three Spaces that follow according to their Mysteries--of all of these in truth and verity am I the Treasure; apart from which there is no Treasure peculiar to \[this\] cosmos. But there are other Words and Mysteries and Regions \[of other worlds\].
+"And all the Limbs that are in Him..., that is, they that dwell in the Mystery of the Ineffable, and they that dwell in Him, and also the Three Spaces that follow according to their Mysteries—of all of these in truth and verity am I the Treasure; apart from which there is no Treasure peculiar to \[this\] cosmos. But there are other Words and Mysteries and Regions \[of other worlds\].
 
 "Now, therefore, Blessed is he who hath found the Words of the Mysteries of the Space towards the exterior. He is a God who hath found the Words of the Mysteries of the second Space, in the midst. He is a Saviour and free of every space who hath found the Words of the Mysteries of the third Space towards the interior....
 
-"But He, on the other hand, who hath found the Words of the Mysteries which I have set forth for you according to a similitude--namely, the Limbs of the Ineffable--Amēn I say unto you, that man who hath found the Words of those Mysteries in the Truth of God, he is the First in Truth, and like unto Him; for it is through these Words and Mysteries that \[all things are made\] and the universe itself stands through that First One. Therefore is he who hath found the Words of these Mysteries, like unto the First. For it is the gnosis of the Gnosis of the Ineffable in which I have spoken with you this day."
+"But He, on the other hand, who hath found the Words of the Mysteries which I have set forth for you according to a similitude—namely, the Limbs of the Ineffable—Amēn I say unto you, that man who hath found the Words of those Mysteries in the Truth of God, he is the First in Truth, and like unto Him; for it is through these Words and Mysteries that \[all things are made\] and the universe itself stands through that First One. Therefore is he who hath found the Words of these Mysteries, like unto the First. For it is the gnosis of the Gnosis of the Ineffable in which I have spoken with you this day."
 
 It is thus seen that the means used in revealing the manner of the highest Mysteries of the Ineffable was by the similitude of the Limbs or Members of the Body. It, therefore, follows, as we have already seen, that this symbolism was one of the most, if not the most, fundamental in this Gnosis. The three stages of perfectioning are those of the Saint, God and Saviour. But these are still stages in evolution or process, no matter how sublime they be. The fourth or consummation is other; it transcends process, it is ever itself with itself, embracing all processes and all powers simultaneously. But we must not be tempted to comment on this instructive passage, for there is quite enough material in it to develop into a small treatise in itself. For an admirable intuition of the Mystery of the Limbs of the Ineffable, and the meaning of the words "the Head is according to the dignity of the Head," etc., the reader is referred to the beautiful passage in *The Untitled Apocalypse* of the Bruce Codex, quoted in the comments on *The Hymn of Jesus* (pp. 54, 55).
 
@@ -365,9 +365,9 @@ It requires no elaboration to show that this is precisely the same mystery as th
 
 Those who have consciousness of these spiritual verities, nay, even those who have but dimly felt their greatness, will easily understand that the story of the crucifixion as believed in by the masses was for the Gnostics but the shadow of an eternal happening that most intimately concerned every man in his inmost nature.
 
-19\. The outer story was centred round a dramatic crisis of death on a stationary cross--a dead symbol, and a symbol of death. But the inner rite was one of movement and "dancing," a living symbol and a symbol of life. This was shown to the disciple--indeed, as we have seen, he was made in the Dance to partake in it--that he might know the mystery of suffering in a moment of Great Experience. He saw it and became it; it was shown him in action. He had seen sorrow and suffering, and the cause of it had been dimly felt; but its ceasing he did not yet know really, for the ceasing of sorrow could only come when he could realize sorrow and joy, suffering and bliss, simultaneously. And that mystery the Christ alone knows.
+19\. The outer story was centred round a dramatic crisis of death on a stationary cross—a dead symbol, and a symbol of death. But the inner rite was one of movement and "dancing," a living symbol and a symbol of life. This was shown to the disciple—indeed, as we have seen, he was made in the Dance to partake in it—that he might know the mystery of suffering in a moment of Great Experience. He saw it and became it; it was shown him in action. He had seen sorrow and suffering, and the cause of it had been dimly felt; but its ceasing he did not yet know really, for the ceasing of sorrow could only come when he could realize sorrow and joy, suffering and bliss, simultaneously. And that mystery the Christ alone knows.
 
-20\. Let the disciple then first see the suffering of the man through, not his own, but His Master's eyes. He will first only see the mystery, grasp it intellectually; he will not as yet realize it. When he realizes it, there will then be bliss indeed, for he will begin to become the Master Himself. And the Master is the conqueror of woe--not, however, in the sense of the annihilator of it, but as the one who rejoices in it; for he knows that it is the necessary concomitant of bliss, and that the more pain he suffers in one portion of his nature, the more bliss he experiences in another; the deeper the one the deeper the other, and therewith the intenser becomes his whole nature. His Great Body is learning to respond to greater and greater impulses or "vibrations."
+20\. Let the disciple then first see the suffering of the man through, not his own, but His Master's eyes. He will first only see the mystery, grasp it intellectually; he will not as yet realize it. When he realizes it, there will then be bliss indeed, for he will begin to become the Master Himself. And the Master is the conqueror of woe—not, however, in the sense of the annihilator of it, but as the one who rejoices in it; for he knows that it is the necessary concomitant of bliss, and that the more pain he suffers in one portion of his nature, the more bliss he experiences in another; the deeper the one the deeper the other, and therewith the intenser becomes his whole nature. His Great Body is learning to respond to greater and greater impulses or "vibrations."
 
 The consummation is that he becomes capable of experiencing joy in sorrow and sorrow in joy; and thus reaches to the gnosis that these are inseparables, and that the solution of the mystery is the power of ever experiencing both simultaneously.
 
@@ -377,7 +377,7 @@ If we could only realize that all the ugliness and misery and confusion of life 
 
 22\. But the term that our Gnostic writer chooses with which to depict this grade of being is not Christ, but Word or Reason (Logos). This Reason is not the ratiocinative faculty in man which conditions him as a duality; it is rather more as a Divine Monad, as Pure Reason, or that which can hold all opposites in one. It is called Word because it is the immediate intelligible Utterance of God.
 
-23\. This is the first mystery that man must learn to understand; then will he be able to understand God as unity; and only finally will he understand the greatest mystery of all--man, the personal man, the thing we each of us now are, God in multiplicity, and why there is suffering.
+23\. This is the first mystery that man must learn to understand; then will he be able to understand God as unity; and only finally will he understand the greatest mystery of all—man, the personal man, the thing we each of us now are, God in multiplicity, and why there is suffering.
 
 24\. With this the writer breaks off, knowing fully how difficult it is to express in human speech the living ideas that have come to birth in him, and knowing that there are still more marvellous truths of which he has caught some glimpse or heard some echo, but which he feels he can in no way set forth in proper decency.
 
@@ -387,7 +387,7 @@ And so he tells us the Lord is taken up, unseen by the multitudes. That is to sa
 
 ## Postscript
 
-The vision itself is not so marvellous as the instruction; nevertheless it allows us to see that the Cross in its supernal nature is the Heavenly Man with arms outstretched in blessing, showering benefits on all--the perpetual Self-sacrifice (*F.*, 330). And in this connection we should remind ourselves of the following striking sentence from *The Untitled Apocalypse* of the Bruce Codex, an apocalypse which contains perhaps the most sublime visions that have survived to us from the Gnosis:
+The vision itself is not so marvellous as the instruction; nevertheless it allows us to see that the Cross in its supernal nature is the Heavenly Man with arms outstretched in blessing, showering benefits on all—the perpetual Self-sacrifice (*F.*, 330). And in this connection we should remind ourselves of the following striking sentence from *The Untitled Apocalypse* of the Bruce Codex, an apocalypse which contains perhaps the most sublime visions that have survived to us from the Gnosis:
 
 "The Outspreading of His Hands is the manifestation of the Cross."
 
@@ -416,7 +416,7 @@ Philip is reproved by the Saviour for his unmerciful spirit.
 
 "And the Saviour having turned, stretched up His hand, and marked a Cross in the Air coming down from Above even unto the Abyss, and it was full of Light, and had its form after the likeness of a ladder. And all the multitude that had gone down from the City into the Abyss came up on the Ladder of the Cross of Light; but there remained below the proconsul and the viper which these worshipped. And when the multitude had come up, having looked upon Philip hanging head downwards, they lamented with great lamentation at the lawless action which they had done."
 
-The doers of the "lawless" deed are the same as the "lawless Jews" in the *Acts of John*--"those who are under the law of the lawless Serpent"; that is to say, those who are under the sway of Generation, as contrasted with those under the law of Re-generation (see *Hymn of Jesus*, pp. 28, 47).
+The doers of the "lawless" deed are the same as the "lawless Jews" in the *Acts of John*—"those who are under the law of the lawless Serpent"; that is to say, those who are under the sway of Generation, as contrasted with those under the law of Re-generation (see *Hymn of Jesus*, pp. 28, 47).
 
 Philip stands for the man learning the last lesson of divine mercy. The Proconsul and the Viper are the antitypes of the Saviour and the Serpent of Wisdom. The crucifixion of Philip is, however, not the same as the crucifixion of the Christ; he is hanged reversed, his head to the earth and not towards heaven. It is a lower grade of the mysteries.
 
@@ -426,7 +426,7 @@ His baptism was on this wise: He washed Himself in the Jordan, that is the Strea
 
 It was because of these and such like ideas, and in the conviction that the mystery of the crucifixion was to be worked out in every man, that a Gnostic writer, following the Valentinian tradition, explains a famous passage in the Pauline *Letter to the Ephesians* as follows:
 
-"'For this cause I bow my knees to the God and Father and Lord of our Lord Jesus Christ, that God may vouchsafe to you that Christ may dwell in your inner man'--that is to say, the psychic and not the bodily man--'that ye may be strong to know what is the Depth'--that is, the Father of the universals--'and what is the Breadth'--that is the Cross, the Boundary of the Plērōma \[or Fullness\]--'and what is the Greatness'--that is, the Plērōma of the æons \[the eternities or universals, the Limbs of the Body of the Ineffable\]." (*F.*, 532).
+"'For this cause I bow my knees to the God and Father and Lord of our Lord Jesus Christ, that God may vouchsafe to you that Christ may dwell in your inner man'—that is to say, the psychic and not the bodily man—'that ye may be strong to know what is the Depth'—that is, the Father of the universals—'and what is the Breadth'—that is the Cross, the Boundary of the Plērōma \[or Fullness\]—'and what is the Greatness'—that is, the Plērōma of the æons \[the eternities or universals, the Limbs of the Body of the Ineffable\]." (*F.*, 532).
 
 To be closely compared with the Vision in *The Acts of John* is the Address of Andrew to the Cross in *The Acts of Andrew*. They both plainly belong to the same tradition, and might indeed have been written by the same hand.
 
@@ -440,7 +440,7 @@ To be closely compared with the Vision in *The Acts of John* is the Address of A
 
 "O Cross, engine, most skilfully devised, of Salvation, given unto men by the Highest; O Cross, invincible trophy of the Conquest of Christ o'er His foes; O Cross, thou life-giving tree, roots planted on earth, fruit treasured in heaven; O Cross most venerable, sweet thing and sweet name; O Cross most worshipful, who bearest as grapes the Master, the true vine, who dost bear, too, the Thief as thy fruit, fruitage of faith through confession; thou who bringest the worthy to God through the Gnosis and summonest sinners home through repentance!"
 
-A magnificent address indeed. The identification of the Master and the man with the Cross and in the Cross is hardly disguised. The Cross is the Tree of Life and the tree of death simultaneously. "Give up thy life that thou mayest live," says that inspired mystic treatise, *The Voice of the Silence*, and this is no other than the secret of the Mystery of the Cross. The Master is hanged between two thieves, the one repentant and the other obdurate, the soul turned towards the Light and towards the Darkness, all united in the one Mystery of the Cross--the Mystery of Man.
+A magnificent address indeed. The identification of the Master and the man with the Cross and in the Cross is hardly disguised. The Cross is the Tree of Life and the tree of death simultaneously. "Give up thy life that thou mayest live," says that inspired mystic treatise, *The Voice of the Silence*, and this is no other than the secret of the Mystery of the Cross. The Master is hanged between two thieves, the one repentant and the other obdurate, the soul turned towards the Light and towards the Darkness, all united in the one Mystery of the Cross—the Mystery of Man.
 
 We have seen above that Philip is hanged head downwards, but he is not the most famous instance of this reversal. The best known is associated with the name of Peter in the mystic romances.
 
@@ -450,19 +450,19 @@ Thus in a fragment of the Linus-collection called *The Martyrdom of Peter*, we l
 
 "I have desired to imitate Thee in Thy Passion too; yet would I not take on myself to be hanged upright.
 
-"For we, pure men and sinners, are born from Adam, but Thou art God of God, Light of true Light, before all æons and after them; thought worthy to become for men Man without strain of man, Thou has stood forth man's glorious Saviour--Thou ever upright, ever raised on high, eternally Above!
+"For we, pure men and sinners, are born from Adam, but Thou art God of God, Light of true Light, before all æons and after them; thought worthy to become for men Man without strain of man, Thou has stood forth man's glorious Saviour—Thou ever upright, ever raised on high, eternally Above!
 
 "We, men according to the flesh, are sons of the First Man (Adam), who sank his being in the earth, whose fall in human generation is shown forth.
 
 "For we are brought to birth in such a way, that we do seem to be poured into earth, so that the right is left, the left doth right become; in that our state is changed in those who are the authors of this life.
 
-"For this world down below doth think the right what is the left--this world in which Thou, Lord, hast found us like the Ninevites, and by Thy holy preaching hast thou rescued these about to die."
+"For this world down below doth think the right what is the left—this world in which Thou, Lord, hast found us like the Ninevites, and by Thy holy preaching hast thou rescued these about to die."
 
 The "authors of this life" of reversal, are the "parents" of the "lower nature"; not our natural parents whom we are to love, but the powers of illusion we are to abandon. The Jonah-myth was used as a type of the Initiate, who after being "three days" in the Belly of the Fish, the Great Life or Animal that dwells in the Ocean or Great Water, is vomited forth re-generate, and so a fit vehicle for preaching with compelling words or acts for the benefit of those in Nineveh or the Jerusalem Below, or this world.
 
 But for those who had ears to hear there was a still further instruction concerning the secret of the Mystic Cross.
 
-"But ye, my brothers, who have the right to hear, lend me the ears of your heart, and understand what now must be revealed to you--the hidden mystery of every nature and secret source of every thing composed.
+"But ye, my brothers, who have the right to hear, lend me the ears of your heart, and understand what now must be revealed to you—the hidden mystery of every nature and secret source of every thing composed.
 
 "For the First Man, whose race I represent by my position, with head reversed, doth symbolize the birth into destruction; for that his birth was death and lacked the Life-stream.
 
@@ -480,9 +480,9 @@ But for those who had ears to hear there was a still further instruction concern
 
 "Therefore with Jesus, Christ, true God, ascend the Cross. He hath been made for us the One and Only Word; whence also doth the Spirit say: 'Christ is the Word and Voice of God.'
 
-"The Word in truth is symbolled forth by that straight stem on which I hang. As for the Voice--since that voice is a thing of flesh, with features not to be ascribed unto God's nature, the cross-piece of the Cross is thought to figure forth that human nature which suffered the fault of change in the First Man, but by the help of God-and-man received again its real Mind.
+"The Word in truth is symbolled forth by that straight stem on which I hang. As for the Voice—since that voice is a thing of flesh, with features not to be ascribed unto God's nature, the cross-piece of the Cross is thought to figure forth that human nature which suffered the fault of change in the First Man, but by the help of God-and-man received again its real Mind.
 
-"Right in the centre, joining twain in one, is set the nail of discipline--conversion and repentance." (*F.*, 446-449.)
+"Right in the centre, joining twain in one, is set the nail of discipline—conversion and repentance." (*F.*, 446-449.)
 
 The interpretation becomes somewhat strained towards the end. The reversed hanging typified the man of sex, or the man still under the sway of generation, separated into male and female. Such hang head-downwards in the Great Womb of Nature, and all is reversed for them. Hanged upright, the re-generate man contains in himself in active operation the twin powers in union, now used for spiritual creation, and self-perfection.
 
