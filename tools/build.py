@@ -237,6 +237,8 @@ def collect():
         for stray in sorted(base.glob('*.*')) if base.exists() else []:
             if stray.is_file() and not stray.name.startswith(('.', '_')) and stray.name.upper() != 'README.MD':
                 held.append((stray.relative_to(TEXTS).as_posix(), 'it isn\'t inside a section folder'))
+    # an empty shelf of sourced texts stays off the site until it has something on it; empty submission shelves invite writers
+    sections = [s for s in sections if s['texts'] or s['kind'] == 'submitted']
     sections.sort(key=lambda s: (list(KINDS).index(s['kind']), int(s['order']) if s['order'].isdigit() else 50, s['title']))
     return sections, held
 
@@ -288,7 +290,8 @@ def page(template, out, root, title, **parts):
     body = Template((SITE / template).read_text('utf-8')).substitute(root=root, **parts)
     p = OUT / out
     p.parent.mkdir(parents=True, exist_ok=True)
-    p.write_text(base.substitute(root=root, title=esc(title), body=body, description=esc(parts.get('description', '') or
+    p.write_text(base.substitute(root=root, title=esc(title), body=body, home=URL, share=esc(title.split(' | ')[0]),
+        address=URL + re.sub(r'index\.html$', '', out), description=esc(parts.get('description', '') or
         'A neutral, freely available repository of Gnostic records, ancient and modern.')), 'utf-8')
 
 
@@ -321,7 +324,7 @@ def build():
     shutil.rmtree(OUT, ignore_errors=True)
     OUT.mkdir()
     sections, held = collect()
-    for f in ('site.css', 'library.js', 'seal.jpg'):
+    for f in ('site.css', 'library.js', 'seal.jpg', 'preview.jpg'):
         shutil.copyfile(SITE / f, OUT / f)
     (OUT / '.nojekyll').touch()
 
