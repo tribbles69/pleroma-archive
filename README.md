@@ -10,6 +10,7 @@ editorially independent of the Church's teaching.
 |---|---|
 | `texts/` | The Archive itself. Each folder is a section and each file a text |
 | `site/` | The words and look of the pages. Edit the home page in `home.html` |
+| `tools/submission-form/` | The script behind the submission form, and how to set it up |
 | `tools/` | The builder. `build.py` turns the two folders above into the site, and `test_build.py` checks it |
 
 To build it on a computer: `pip install -r tools/requirements.txt`, then `python3 tools/build.py`. The site is

@@ -52,6 +52,22 @@ section { margin-bottom:44px; }
 .submit-cta h3 { font:400 .86rem/1.5 'Cinzel', serif; letter-spacing:.2em; text-transform:uppercase; color:var(--gold); margin-bottom:12px; }
 .email-note { margin:14px 0 0; font-size:.95rem; color:var(--soft); }
 
+.form { margin:28px 0 36px; }
+.form label, .form legend { display:block; font:600 1.05rem/1.4 'Crimson Text', Georgia, serif; margin:22px 0 6px; }
+.form label span { font-weight:400; color:var(--soft); }
+.form input:not([type=checkbox]), .form select, .form textarea { width:100%; padding:11px 13px; font:1.1rem/1.5 'Crimson Text', Georgia, serif; color:var(--ink); background:rgba(255,255,255,.45); border:1px solid var(--gold); border-radius:0; }
+.form textarea { resize:vertical; display:block; }
+.form fieldset { border:1px solid var(--parchment-dark); padding:4px 20px 20px; margin:30px 0 8px; min-width:0; }
+.form legend { font:400 .78rem/1.6 'Cinzel', serif; letter-spacing:.15em; text-transform:uppercase; color:var(--gold); margin:0; padding:0 8px; }
+.form .hint { margin:5px 0 0; font-size:.98rem; color:var(--soft); }
+.form .ticks label { display:grid; grid-template-columns:auto 1fr; gap:12px; font-weight:400; margin:14px 0 0; cursor:pointer; }
+.form .ticks label span { color:inherit; }
+.form .ticks input { width:20px; height:20px; margin:2px 0 0; accent-color:var(--gold); }
+.form button { margin-top:26px; background:none; cursor:pointer; }
+.form button:disabled { opacity:.55; cursor:default; }
+.form-says { min-height:1.7em; margin:14px 0 0; color:var(--red); }
+.trap { position:absolute; left:-9999px; }
+select:focus-visible, textarea:focus-visible, button:focus-visible { outline:2px solid var(--red); outline-offset:3px; }
 .search { margin-bottom:44px; }
 .search label { display:block; font:400 .78rem/1.6 'Cinzel', serif; letter-spacing:.15em; text-transform:uppercase; color:var(--gold); margin-bottom:6px; }
 .search input { width:100%; padding:12px 14px; font:1.1rem 'Crimson Text', Georgia, serif; color:var(--ink); background:rgba(255,255,255,.45); border:1px solid var(--gold); border-radius:0; }
