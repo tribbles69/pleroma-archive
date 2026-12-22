@@ -1,0 +1,4 @@
+Title: Apocrypha & Pseudepigrapha
+About: Jewish and Christian writings outside the canon that share ideas and stories with the Gnostic books.
+Empty: Texts under curation.
+Order: 25
