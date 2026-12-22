@@ -42,21 +42,73 @@
     </ul>
   </section>
 
-  <section>
+  <section id="send">
     <h2>How to Submit</h2>
-    <p>Send your submission by email. Include the following:</p>
-    <ul class="requirements">
-      <li>Your text as a plain text (.txt) or document (.docx, .pdf) attachment</li>
-      <li>The name or pseudonym you wish attributed in the archive</li>
-      <li>A brief note on the nature of the work (one or two sentences is sufficient)</li>
-      <li>This line: “I have read the submission terms and agree to them, including the publication of anything the text reveals about my beliefs.” Here are the <a href="${root}submission-terms.html">submission terms</a></li>
-    </ul>
-    <p>The curator will review your submission and respond. Accepted works are published with your attribution, free for anyone to read and download. You keep the copyright, so nobody may republish or sell your work without your permission, and you can ask us to take it down at any time.</p>
+    <p>The curator, the Rt Revd Aaron Clews, reads every submission and will reply. Accepted works are published with your attribution, free for anyone to read and download. You keep the copyright, so nobody may republish or sell your work without your permission, and you can ask us to take it down at any time.</p>
+
+    <form id="submit-form" class="form" data-url="$form_url" data-terms="22 December 2026" hidden>
+      <p class="form-note">Everything is needed unless it says otherwise. <a href="${root}privacy.html">What we do with your details</a>.</p>
+
+      <label for="f-title">Title of the work</label>
+      <input id="f-title" name="title" type="text" maxlength="200" required autocomplete="off">
+
+      <label for="f-name">Name to publish under</label>
+      <input id="f-name" name="name" type="text" maxlength="120" required autocomplete="off" aria-describedby="h-name">
+      <p class="hint" id="h-name">Your own, a pseudonym, or “Anonymous”.</p>
+
+      <label for="f-email">Your email</label>
+      <input id="f-email" name="email" type="email" maxlength="200" required autocomplete="email" aria-describedby="h-email">
+      <p class="hint" id="h-email">Never published. We use it to reply, and to know it’s you if you ask for a removal.</p>
+
+      <label for="f-section">Where it belongs</label>
+      <select id="f-section" name="section"><option value="">Not sure</option>$options</select>
+
+      <label for="f-about">About the work <span>(optional)</span></label>
+      <textarea id="f-about" name="about" rows="2" maxlength="400" aria-describedby="h-about"></textarea>
+      <p class="hint" id="h-about">A sentence or two, published beside the title.</p>
+
+      <fieldset>
+        <legend>The work itself</legend>
+        <label for="f-file">Choose a file</label>
+        <input id="f-file" name="file" type="file" accept=".txt,.md,.docx,.pdf" aria-describedby="h-file">
+        <p class="hint" id="h-file">.docx, .pdf, .txt or .md, up to 10 MB. If you’re using a pseudonym, check that your real name isn’t in the file or its properties.</p>
+        <label for="f-text">Or paste the text</label>
+        <textarea id="f-text" name="text" rows="6"></textarea>
+      </fieldset>
+
+      <label for="f-note">Note to the curator <span>(optional)</span></label>
+      <textarea id="f-note" name="note" rows="2" maxlength="3000" aria-describedby="h-note"></textarea>
+      <p class="hint" id="h-note">Not published.</p>
+
+      <p class="trap" aria-hidden="true"><label for="f-website">Leave this empty</label><input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off"></p>
+
+      <fieldset class="ticks">
+        <legend>Your agreement</legend>
+        <label><input type="checkbox" name="own" required> <span>This is my own work, or I have the permission of everyone who holds rights in it.</span></label>
+        <label><input type="checkbox" name="age" required> <span>I am 18 or over, or my parent or guardian has emailed you to agree.</span></label>
+        <label><input type="checkbox" name="terms" required> <span>I accept the <a href="${root}submission-terms.html" target="_blank" rel="noopener">submission terms</a>, and understand that anyone will be able to read and download my work for free.</span></label>
+        <label><input type="checkbox" name="beliefs" required> <span>I agree to the Archive keeping and publishing anything the work reveals about my beliefs or private life.</span></label>
+      </fieldset>
+
+      <button type="submit" class="submit-btn">Send to the Archive</button>
+      <p id="form-says" class="form-says" role="status"></p>
+    </form>
+
+    <div id="form-thanks" class="submit-cta" tabindex="-1" hidden>
+      <h3>Received, with thanks</h3>
+      <p>Your reference is <strong id="form-ref"></strong>. Please keep a note of it. The curator will read your work and reply by email.</p>
+    </div>
+
+    <details id="by-email" class="contents" open>
+      <summary>Submit by email</summary>
+      <p>Write to <a href="mailto:pleromaarchive@gmail.com?subject=Archive%20Submission">pleromaarchive@gmail.com</a>, and include:</p>
+      <ul class="requirements">
+        <li>Your text as a .txt, .md, .docx or .pdf attachment</li>
+        <li>The title, and the name or pseudonym to publish it under</li>
+        <li>A sentence or two about the work</li>
+        <li>This line: “I have read the submission terms and agree to them, including the publication of anything the text reveals about my beliefs.” Here are the <a href="${root}submission-terms.html">submission terms</a></li>
+      </ul>
+    </details>
   </section>
 
-  <div class="submit-cta">
-    <h3>Send Your Record</h3>
-    <p>Submissions are reviewed by the Rt Revd Aaron Clews, Bishop of the Church of Barbelo, before publication.</p>
-    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=pleromaarchive@gmail.com&su=Archive+Submission" target="_blank" rel="noopener" class="submit-btn">Send by Email</a>
-    <p class="email-note">pleromaarchive@gmail.com</p>
-  </div>
+  <script src="${root}submit.js" defer></script>

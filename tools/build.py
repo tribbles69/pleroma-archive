@@ -18,6 +18,8 @@ import mammoth, markdown, nh3
 ROOT = Path(__file__).resolve().parent.parent
 TEXTS, SITE, OUT = ROOT / 'texts', ROOT / 'site', ROOT / '_site'
 URL = 'https://tribbles69.github.io/pleroma-archive/'      # the site's address: change it here when it has its own domain
+# where the submission form sends to (tools/submission-form/README.md). Empty: the page offers email only
+FORM_URL = ''
 KINDS = {'sourced': 'Restored & sourced texts', 'submitted': 'Community submissions'}
 TYPES = {'.txt', '.md', '.docx', '.pdf'}
 FIELDS = {
@@ -217,7 +219,7 @@ def collect():
         base = TEXTS / kind
         for folder in sorted(p for p in base.iterdir() if p.is_dir()) if base.exists() else []:
             s = section_info(folder)
-            s.update(id=slugify(folder.name), kind=kind, texts=[])
+            s.update(id=slugify(folder.name), folder=folder.name, kind=kind, texts=[])
             for path in sorted(folder.rglob('*')):
                 name = path.relative_to(TEXTS).as_posix()
                 if path.is_dir() or path.name.startswith(('.', '_', '~$')) or path.name.endswith('.info.txt') or path.name.upper() == 'README.MD':
@@ -324,7 +326,7 @@ def build():
     shutil.rmtree(OUT, ignore_errors=True)
     OUT.mkdir()
     sections, held = collect()
-    for f in ('site.css', 'library.js', 'seal.jpg', 'preview.jpg'):
+    for f in ('site.css', 'library.js', 'submit.js', 'seal.jpg', 'preview.jpg'):
         shutil.copyfile(SITE / f, OUT / f)
     (OUT / '.nojekyll').touch()
 
@@ -342,7 +344,8 @@ def build():
          '\n<div class="ornament" aria-hidden="true">— ✦ —</div>\n' + shelves('submitted'))
     page('restored.html', 'restored.html', '', 'Restored Texts | The Pleroma Archive', shelves=shelves('sourced'))
     page('community.html', 'user-submission.html', '', 'Community Submissions | The Pleroma Archive', shelves=shelves('submitted'))
-    page('submit.html', 'submissions.html', '', 'Submit a Record | The Pleroma Archive')
+    page('submit.html', 'submissions.html', '', 'Submit a Record | The Pleroma Archive', form_url=esc(FORM_URL),
+         options=''.join(f'<option value="{esc(s["folder"])}">{esc(s["title"])}</option>' for s in sections if s['kind'] == 'submitted'))
     for name, title in (('privacy', 'Privacy'), ('terms', 'Terms & Copyright'), ('submission-terms', 'Submission Terms'), ('accessibility', 'Accessibility')):
         page(f'{name}.html', f'{name}.html', '', f'{title} | The Pleroma Archive')
     # GitHub shows 404.html at any address that doesn't exist, however deep, so its links are full addresses
