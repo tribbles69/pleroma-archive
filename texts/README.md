@@ -74,4 +74,5 @@ About: One line describing the section.
 Order: 15
 ```
 
-A folder inside a section becomes a heading within it.
+A folder inside a section becomes a heading within it. A sourced section with no texts in it, such as Hermetica,
+stays off the site until it has one.
