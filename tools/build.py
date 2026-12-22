@@ -17,6 +17,7 @@ import mammoth, markdown, nh3
 
 ROOT = Path(__file__).resolve().parent.parent
 TEXTS, SITE, OUT = ROOT / 'texts', ROOT / 'site', ROOT / '_site'
+URL = 'https://tribbles69.github.io/pleroma-archive/'      # the site's address: change it here when it has its own domain
 KINDS = {'sourced': 'Restored & sourced texts', 'submitted': 'Community submissions'}
 TYPES = {'.txt', '.md', '.docx', '.pdf'}
 FIELDS = {
@@ -339,6 +340,10 @@ def build():
     page('restored.html', 'restored.html', '', 'Restored Texts | The Pleroma Archive', shelves=shelves('sourced'))
     page('community.html', 'user-submission.html', '', 'Community Submissions | The Pleroma Archive', shelves=shelves('submitted'))
     page('submit.html', 'submissions.html', '', 'Submit a Record | The Pleroma Archive')
+    for name, title in (('privacy', 'Privacy'), ('terms', 'Terms & Copyright'), ('submission-terms', 'Submission Terms'), ('accessibility', 'Accessibility')):
+        page(f'{name}.html', f'{name}.html', '', f'{title} | The Pleroma Archive')
+    # GitHub shows 404.html at any address that doesn't exist, however deep, so its links are full addresses
+    page('404.html', '404.html', URL, 'Page not found | The Pleroma Archive')
     (OUT / 'library').mkdir()      # the old address of the restored texts
     (OUT / 'library/restored.html').write_text('<!DOCTYPE html><meta charset="utf-8"><title>Moved</title>'
         '<meta http-equiv="refresh" content="0; url=../restored.html"><a href="../restored.html">Restored Texts</a>\n', 'utf-8')
@@ -350,6 +355,11 @@ def build():
     keep = ('title', 'author', 'translator', 'date', 'language', 'codex', 'tradition', 'source', 'rights', 'about', 'added', 'kind', 'section')
     (OUT / 'catalogue.json').write_text(json.dumps([{**{k: t[k] for k in keep if t.get(k)}, 'url': f'texts/{t["slug"]}/'} for t in texts], ensure_ascii=False, indent=1), 'utf-8')
     (OUT / 'search.json').write_text(json.dumps({t['slug']: re.sub(r'\s+', ' ', t['plain']) for t in texts}, ensure_ascii=False), 'utf-8')
+    addresses = ['', 'library.html', 'restored.html', 'user-submission.html', 'submissions.html', 'privacy.html', 'terms.html',
+                 'submission-terms.html', 'accessibility.html'] + [f'texts/{t["slug"]}/' for t in texts]
+    (OUT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+                                     ''.join(f'<url><loc>{URL}{a}</loc></url>\n' for a in addresses) + '</urlset>\n', 'utf-8')
+    (OUT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {URL}sitemap.xml\n', 'utf-8')
     return sections, held
 
 

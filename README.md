@@ -18,4 +18,8 @@ written to `_site/`, which isn't kept in the repository. Pushing to `main` publi
 
 `catalogue.json` on the site lists every published text with its details, for anyone who wants to reuse it.
 
+The policies are `privacy.html`, `terms.html`, `submission-terms.html` and `accessibility.html` in `site/`. They describe
+how things are now, so change them, and the date at the top, before anything they describe changes. `404.html` is the
+missing-page screen. When the Archive has its own domain, change `URL` near the top of `tools/build.py`.
+
 Contact: pleromaarchive@gmail.com

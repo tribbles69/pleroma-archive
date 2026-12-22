@@ -73,6 +73,9 @@ checks = {
     'subfolders become groups': live['nested']['group'] == 'Codex II',
     'coming texts have no page': not (b.OUT / 'texts/soon').exists() and 'Not Yet' in site('library.html'),
     'originals and plain text download': (b.OUT / 'texts/word-poem/word-poem.docx').exists() and (b.OUT / 'texts/word-poem/word-poem.txt').exists() and (b.OUT / 'texts/scan/scan.pdf').exists(),
+    'the missing-page screen links by full address': f'href="{b.URL}library.html"' in site('404.html') and f'href="{b.URL}site.css"' in site('404.html'),
+    'every page links to the policies': all('privacy.html"' in f.read_text('utf-8') for f in b.OUT.rglob('*.html') if f.parent.name != 'library'),
+    'the sitemap lists published texts only': 'texts/nested/' in site('sitemap.xml') and 'texts/soon/' not in site('sitemap.xml'),
     'catalogue lists every text': len(json.loads(site('catalogue.json'))) == 8,
 }
 for name, ok in checks.items():
