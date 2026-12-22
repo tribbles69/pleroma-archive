@@ -5,7 +5,9 @@
 2. Choose **Add file → Upload files**, drop the file in, and commit.
 3. The site updates itself in a couple of minutes.
 
-**This repository is public.** Only upload a submission once you've approved it and have the writer's permission.
+**This repository is public.** Only upload a submission once you've approved it and the writer has sent the agreement
+line from the [submission terms](https://tribbles69.github.io/pleroma-archive/submission-terms.html). Keep that email.
+If they chose a pseudonym, check that their real name isn't in the file, its name, or a Word document's properties.
 
 ## What goes at the top of the file
 
