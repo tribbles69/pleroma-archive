@@ -1,4 +1,4 @@
 Title: Nag Hammadi Library
-About: Texts from the Coptic codices found near Nag Hammadi in 1945.
+About: Texts from the Coptic codices found near Nag Hammadi in 1945. We are making our own open English translations, beginning with the Gospel of Thomas.
 Empty: Texts under curation.
 Order: 10

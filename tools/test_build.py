@@ -52,6 +52,8 @@ put('submitted/poems/photo.jpg', b'x')
 put('submitted/poems/broken.docx', b'not a zip')
 put('submitted/stray.txt', f'Title: Stray\n{SUB}\nText\n')
 
+put('sourced/bare-shelf/_section.txt', 'Title: Bare Shelf\n')
+put('submitted/open-shelf/_section.txt', 'Title: Open Shelf\n')
 sections, held = b.build()
 live = {t['slug']: t for s in sections for t in s['texts'] if not t['coming']}
 why = dict(held)
@@ -76,6 +78,10 @@ checks = {
     'the missing-page screen links by full address': f'href="{b.URL}library.html"' in site('404.html') and f'href="{b.URL}site.css"' in site('404.html'),
     'every page links to the policies': all('privacy.html"' in f.read_text('utf-8') for f in b.OUT.rglob('*.html') if f.parent.name != 'library'),
     'the sitemap lists published texts only': 'texts/nested/' in site('sitemap.xml') and 'texts/soon/' not in site('sitemap.xml'),
+    'an empty sourced shelf is hidden': 'Bare Shelf' not in site('library.html') + site('index.html') + site('restored.html'),
+    'an empty submission shelf still shows': 'Open Shelf' in site('user-submission.html'),
+    'every page can be shared with a picture': all(f'og:image" content="{b.URL}preview.jpg"' in f.read_text('utf-8') for f in b.OUT.rglob('*.html') if f.parent.name != 'library') and (b.OUT / 'preview.jpg').exists(),
+    'a text is shared under its own title and address': 'og:title" content="The Test Gospel"' in site('texts/the-test-gospel/index.html') and f'og:url" content="{b.URL}texts/the-test-gospel/"' in site('texts/the-test-gospel/index.html'),
     'catalogue lists every text': len(json.loads(site('catalogue.json'))) == 8,
 }
 for name, ok in checks.items():
